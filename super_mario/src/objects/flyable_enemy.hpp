@@ -7,9 +7,9 @@
 #include "speed.hpp"
 
 namespace NovSev {
-	class Enemy : public RectMapMovableAdapter, public Movable, public Collisionable {
+	class FlyableEnemy : public RectMapMovableAdapter, public Movable, public Collisionable {
 		public:
-			Enemy(const Coord& top_left, const int width, const int height);
+			FlyableEnemy(const Coord& top_left, const int width, const int height);
 
 			Rect get_rect() const noexcept override;
 			Speed get_speed() const noexcept override;
@@ -21,5 +21,5 @@ namespace NovSev {
             void move_horizontally() noexcept override;
             void move_vertically() noexcept override;
 	};
-}
+};
 

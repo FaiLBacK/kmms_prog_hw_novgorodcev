@@ -1,6 +1,6 @@
 ﻿#include "first_level.hpp"
 
-#include "second_level.hpp"
+#include "new_second_level.hpp"
 
 using NovSev::FirstLevel;
 
@@ -11,7 +11,7 @@ FirstLevel::FirstLevel(UIFactory* ui_factory) : GameLevel(ui_factory) {
 NovSev::GameLevel* FirstLevel::get_next() {
 	if (!next) {
 		clear_data();
-		next = new NovSev::SecondLevel(ui_factory);
+		next = new NovSev::NewSecondLevel(ui_factory);
 	}
 	return next;
 }
